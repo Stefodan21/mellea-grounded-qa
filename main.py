@@ -13,6 +13,7 @@ logging.basicConfig(
 
 def main():
     logging.info("Starting document processing pipeline")
+    dbloader.extract_corpus()
     dbloader.load_documents()
     chunker.chunk_documents()
     logging.info("Pipeline completed successfully")

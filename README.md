@@ -44,9 +44,22 @@ The `textjson/` and `chunkeddata/` folders and their JSON files are created when
 
 ## Run the pipeline
 
-```bash
-python3 main.py
-```
+## Corpus Setup
+
+The syllabus files are not included in the repository
+because they contain faculty contact information.
+
+1. Obtain the syllabus ZIP file.
+2. Rename it to `syllabi.zip`.
+3. Place it in the project's root directory.
+4. Run `python main.py`.
+
+The program automatically extracts the ZIP into the
+`corpus/` directory before loading and chunking the documents.
+
+Both `syllabi.zip` and `corpus/` are excluded from Git
+tracking to protect faculty information.
+
 
 This runs the document loader (`dbloader.py`) and then the chunker (`chunker.py`).
 

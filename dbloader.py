@@ -1,5 +1,6 @@
 import config as c
 import json
+import zipfile
 import logging
 import pathlib
 from docx import Document
@@ -8,6 +9,10 @@ from spire.doc import Document as SpireDocument
 
 # Paths for the output JSON file and the folder containing Word documents
 outputfile = pathlib.Path("textjson/text.json")
+
+def extract_corpus():
+    with zipfile.ZipFile("syllabi.zip", "r") as zip_file:
+        zip_file.extractall("corpus")
 
 def load_documents():
 
@@ -92,4 +97,5 @@ def load_documents():
         
 
 if __name__ == "__main__":
+    extract_corpus()
     load_documents()
