@@ -14,6 +14,10 @@ __pycache__/
 # Secrets / local config
 .env
 .env.*
+corpus/*.doc
+corpus/*.docx
+corpus/*.png
+
 
 # Editor / OS
 .vscode/
